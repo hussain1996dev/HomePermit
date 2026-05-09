@@ -286,7 +286,7 @@ export default function EnterOtp() {
                     className={`w-full py-4 rounded-xl text-white text-lg font-medium transition ${
                         isComplete && !loading
                             ? "bg-[#0E2A3D] hover:bg-[#0a1f2d]"
-                            : "bg-[#0E2A3D]/70 cursor-not-allowed"
+                            : "bg-[#0E2A3D] cursor-not-allowed"
                     }`}
                 >
                     {loading ? "Verifying..." : "Confirm"}

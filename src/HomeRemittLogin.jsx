@@ -77,7 +77,7 @@ export default function HomeRemittLogin() {
                     onClick={handleSubmit}
                     className={`w-full py-4 rounded-xl text-white text-lg font-medium mt-6 transition ${isValid
                             ? "bg-[#0E2A3D] hover:bg-[#0E2A3D]"
-                            : "bg-gray-400 cursor-not-allowed"
+                            : "bg-[#0E2A3D] cursor-not-allowed"
                         }`}
                 >
                     Continue
